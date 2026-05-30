@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* Intentional motion for hierarchy and visual calm */
+.hero-glow {
+  animation: hero-glow 10s ease-in-out infinite alternate;
+}
+
+.reveal-up {
+  animation: reveal-up 650ms ease-out both;
+}
+
+.reveal-up-delayed {
+  animation: reveal-up 800ms ease-out both;
+  animation-delay: 120ms;
+}
+
+.reveal-up-delayed-2 {
+  animation: reveal-up 900ms ease-out both;
+  animation-delay: 220ms;
+}
+
+.breathe-slow {
+  animation: breathe-slow 6s ease-in-out infinite;
+}
+
+.total-flash {
+  animation: total-flash 420ms ease-out both;
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes breathe-slow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes total-flash {
+  from {
+    opacity: 0.6;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hero-glow {
+  from {
+    filter: saturate(1);
+  }
+  to {
+    filter: saturate(1.12);
+  }
+}
